@@ -16,8 +16,6 @@
             <patronymic>Анатольевич</patronymic>
             <category>высшая</category>
             <experience_years>13</experience_years>
-            <adult_appointment>true</adult_appointment>
-            <children_appointment>true</children_appointment>
             <description>Стоматолог-хирург, хирург-имплантолог, челюстно-лицевой хирург высшей категории. Член Международной ассоциации дентальной травматологии (IADT). Специализируется на аутотрансплантации зубов (пересадке собственных зубов вместо имплантации, в том числе с сохранением нерва у подростков), дентальной имплантации (Astra Tech и др.), дентальной травматологии, сложном удалении зубов мудрости, синус-лифтинге и детской хирургической стоматологии.</description>
             <picture>https://static.tildacdn.com/tild3232-3938-4635-a139-326630616131/noroot.png</picture>
             <education>
@@ -70,8 +68,6 @@
             <patronymic>Таниосович</patronymic>
             <category>высшая</category>
             <experience_years>15</experience_years>
-            <adult_appointment>true</adult_appointment>
-            <children_appointment>true</children_appointment>
             <description>Стоматолог-ортодонт, детский ортодонт высшей категории, основатель Bassil Orthodontics и сооснователь БН Клиники. Специализируется на комплексном ортодонтическом лечении сложных случаев у детей и взрослых: брекет-системы, элайнеры, лечение на аппаратах с опорой на мини-винты, раннее детское лечение на аппарате Марко Роса, коррекция дисфункции ВНЧС, закрытие диастем и устранение скученности зубов.</description>
             <picture>https://static.tildacdn.com/tild3338-3561-4631-b536-323965393062/noroot.png</picture>
             <education>
