@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<shop version="2.0" date="2026-12-21 16:31">
+<shop version="2.0" date="2026-12-24 15:10">
     <name>БН Клиника</name>
     <company>ООО «БН КЛИНИК»</company>
     <url>https://bnclinic.ru/</url>
     <email>Synergyclinic@yandex.ru</email>
-    <picture>https://static.tildacdn.com/tild6438-6336-4333-a561-346639366236/Logo-02.png</picture>
+    <picture>https://g6350515-ux.github.io/bnclinic-feed/images/logo.png</picture>
 
     <!-- 1. Врачи (10 практикующих врачей БН Клиники) -->
     <doctors>
@@ -17,7 +17,7 @@
             <category>высшая</category>
             <experience_years>13</experience_years>
             <description>Стоматолог-хирург, хирург-имплантолог, челюстно-лицевой хирург высшей категории. Член Международной ассоциации дентальной травматологии (IADT). Специализируется на аутотрансплантации зубов, дентальной имплантации (Astra Tech и др.), дентальной травматологии, сложном удалении зубов мудрости, синус-лифтинге и детской хирургической стоматологии.</description>
-            <picture>https://static.tildacdn.com/tild3232-3938-4635-a139-326630616131/noroot.png</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/novomirskiy.png</picture>
             <education>
                 <organization>Московский государственный медико-стоматологический университет имени А.И. Евдокимова</organization>
                 <finish_year>2013</finish_year>
@@ -69,7 +69,7 @@
             <category>высшая</category>
             <experience_years>15</experience_years>
             <description>Стоматолог-ортодонт, детский ортодонт высшей категории, основатель Bassil Orthodontics и сооснователь БН Клиники. Специализируется на комплексном ортодонтическом лечении сложных случаев у детей и взрослых: брекет-системы, элайнеры, лечение на аппаратах с опорой на мини-винты, раннее детское лечение на аппарате Марко Роса, коррекция дисфункции ВНЧС.</description>
-            <picture>https://static.tildacdn.com/tild3338-3561-4631-b536-323965393062/noroot.png</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/bassil.png</picture>
             <education>
                 <organization>Тверской государственный медицинский университет</organization>
                 <finish_year>2011</finish_year>
@@ -125,7 +125,7 @@
             <surname>Ефанова</surname>
             <patronymic>Сергеевна</patronymic>
             <description>Стоматолог-ортодонт, детский ортодонт. Исправление прикуса у детей и взрослых на брекет-системах, элайнерах и ортодонтических аппаратах.</description>
-            <picture>https://static.tildacdn.com/tild6139-6265-4536-b239-333630646264/__1.jpeg</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/efanova.jpg</picture>
             <job>
                 <organization>БН Клиника</organization>
                 <position>Стоматолог-ортодонт, детский ортодонт</position>
@@ -139,7 +139,7 @@
             <surname>Новомирская</surname>
             <patronymic>Анатольевна</patronymic>
             <description>Стоматолог-хирург, пародонтолог. Удаление зубов, лечение заболеваний дёсен и пародонтита, хирургическая подготовка к имплантации.</description>
-            <picture>https://static.tildacdn.com/tild6166-3232-4263-a430-396564336339/IMG_8195.JPG</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/novomirskaya.jpg</picture>
             <job>
                 <organization>БН Клиника</organization>
                 <position>Стоматолог-хирург, пародонтолог</position>
@@ -153,7 +153,7 @@
             <surname>Протащук</surname>
             <patronymic>Юрьевна</patronymic>
             <description>Стоматолог-ортопед. Эстетическое и функциональное протезирование зубов: коронки, виниры, протезирование на имплантатах.</description>
-            <picture>https://static.tildacdn.com/tild3561-6130-4739-a465-386531333165/0096-1725454674000_1.jpg</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/protashchuk.jpg</picture>
             <job>
                 <organization>БН Клиника</organization>
                 <position>Стоматолог-ортопед</position>
@@ -167,7 +167,7 @@
             <surname>Рудык</surname>
             <patronymic>Андреевна</patronymic>
             <description>Стоматолог-гигиенист. Профессиональная гигиена полости рта по протоколу GBT, отбеливание и профилактика заболеваний полости рта.</description>
-            <picture>https://static.tildacdn.com/tild3761-3938-4834-b738-326231366561/rudyk_olga_andreevna.jpg</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/rudyk.jpg</picture>
             <job>
                 <organization>БН Клиника</organization>
                 <position>Стоматолог-гигиенист</position>
@@ -181,7 +181,7 @@
             <surname>Баландина</surname>
             <patronymic>Дмитриевна</patronymic>
             <description>Стоматолог-терапевт, реставратор. Лечение кариеса и художественная реставрация зубов, бережный приём пациентов.</description>
-            <picture>https://static.tildacdn.com/tild6362-3832-4139-a232-633766633466/DSC00181.jpg</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/balandina.jpg</picture>
             <job>
                 <organization>БН Клиника</organization>
                 <position>Стоматолог-терапевт, реставратор</position>
@@ -195,7 +195,7 @@
             <surname>Тишкова</surname>
             <patronymic>Александровна</patronymic>
             <description>Стоматолог-терапевт, эндодонтист. Лечение корневых каналов, перелечивание, лечение кариеса и пульпита.</description>
-            <picture>https://static.tildacdn.com/tila3166-3134-4636-b962-653239346436/tishkova_elena_aleks.jpg</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/tishkova.jpg</picture>
             <job>
                 <organization>БН Клиника</organization>
                 <position>Стоматолог-терапевт, эндодонтист</position>
@@ -209,7 +209,7 @@
             <surname>Никонова</surname>
             <patronymic>Нодаровна</patronymic>
             <description>Врач-ортодонт. Диагностика и ортодонтическое лечение нарушений прикуса.</description>
-            <picture>https://static.tildacdn.com/tild3762-3833-4664-a630-353138646464/_.jpeg</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/nikonova.jpg</picture>
             <job>
                 <organization>БН Клиника</organization>
                 <position>Врач-ортодонт</position>
@@ -224,7 +224,7 @@
             <patronymic>Анатольевна</patronymic>
             <experience_years>11</experience_years>
             <description>Стоматолог-терапевт, эндодонтист. Лечение кариеса, пульпита и корневых каналов, эндодонтическое перелечивание, апикальная микрохирургия, прямая и керамическая реставрация зубов.</description>
-            <picture>https://static.tildacdn.com/tila6163-6261-4533-b439-656337306663/2026-11-30_185907.jpg</picture>
+            <picture>https://g6350515-ux.github.io/bnclinic-feed/images/yamina.jpg</picture>
             <education>
                 <organization>Воронежский государственный медицинский университет имени Н.Н. Бурденко</organization>
                 <finish_year>2015</finish_year>
